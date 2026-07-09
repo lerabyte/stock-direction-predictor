@@ -15,7 +15,7 @@ The model returns one of two predictions:
 - `1` — NVDA closes higher the next trading day
 - `0` — NVDA closes lower or remains unchanged
 
-It also returns the estimated probability that the stock will close higher.
+It also returns the estimated probability that the stock will close higher! 
 
 ---
 
@@ -36,7 +36,7 @@ The program:
 
 ## Features Used
 
-The model uses the following information:
+The model uses the following information...
 
 ### Recent Returns
 
@@ -71,14 +71,3 @@ The model uses the following information:
 ## Model
 
 The project uses a `RandomForestClassifier`.
-
-A Random Forest combines predictions from many individual decision trees. Each tree looks at the features slightly differently, and the final prediction is based on the combined vote of all the trees.
-
-```python
-RandomForestClassifier(
-    n_estimators=300,
-    min_samples_split=50,
-    random_state=42,
-    class_weight="balanced",
-    n_jobs=-1
-)
