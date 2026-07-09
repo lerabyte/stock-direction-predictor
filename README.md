@@ -2,11 +2,7 @@
 
 A beginner-friendly machine learning project that uses historical NVIDIA stock data and technical indicators to predict whether **NVDA will close higher or lower on the next trading day**.
 
-This project was created for Episode 2 of my **6 Machine Learning Projects in 6 Days** series.
-
-> **Disclaimer:** This project is for educational purposes only. It is not financial advice and should not be used as the sole basis for investment decisions.
-
----
+This project was created for Episode 2 of my **6 Machine Learning Projects in 6 Days** series on TikTok. Follow along!
 
 ## Project Overview
 
